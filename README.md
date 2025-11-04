@@ -1,10 +1,13 @@
 # complex_animation_flutter
 
-A new Flutter project.
+Projeto simples desenvolvido para estudar e aplicar animações personalizadas no Flutter
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+AnimationController
+Tween
+CurvedAnimation
+AnimatedBuilder
 
 A few resources to get you started if this is your first Flutter project:
 
